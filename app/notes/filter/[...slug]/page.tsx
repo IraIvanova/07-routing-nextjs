@@ -2,7 +2,7 @@ import { fetchNotes, PER_PAGE } from '@/lib/api';
 import { NOTE_TAGS } from '@/types/note';
 import { notFound } from 'next/navigation';
 import { dehydrate, HydrationBoundary, QueryClient } from '@tanstack/react-query';
-import NotesClient from '@/app/notes/Notes.client';
+import NotesClient from './Notes.client';
 
 type Props = {
   params: Promise<{ slug: string[] }>;
